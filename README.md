@@ -100,7 +100,7 @@ See [`scripts/TOOLS.md`](scripts/TOOLS.md) for the canonical tool registry.
 
 Skill structure (YAML frontmatter + body), the agent/skill split, the
 "cite every number" guardrail, and several SKILL.md workflows are
-borrowed from Anthropic's MIT-licensed
+borrowed from Anthropic's Apache 2.0-licensed
 [`financial-services`](https://github.com/anthropics/financial-services)
 repo. The institutional MCP connectors (FactSet, Bloomberg, CapIQ,
 Daloopa, Morningstar, S&P) are replaced with free direct-API alternatives.

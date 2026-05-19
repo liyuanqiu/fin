@@ -1,0 +1,15 @@
+fin — Personal US Equity Research Harness
+Copyright (c) 2026 liyuanqiu
+
+This product includes software derived from "Claude for Financial Services"
+(https://github.com/anthropics/financial-services), Copyright (c) Anthropic, PBC,
+licensed under the Apache License, Version 2.0. See LICENSE for the license text.
+
+Modifications include:
+- Adapted from Claude/Cowork plugin format to GitHub Copilot CLI configuration
+- Institutional MCP connectors (FactSet, Bloomberg, CapIQ, Daloopa,
+  Morningstar, S&P) replaced with free direct-API scripts (SEC EDGAR,
+  yfinance, FRED, Fidelity CSV)
+- Skills and agents adapted from institutional FSI workflows to
+  individual-investor US-equity research
+- Added: scripts/preflight.py (harness routing + pre-send checklist)
