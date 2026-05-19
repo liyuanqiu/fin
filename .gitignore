@@ -1,0 +1,31 @@
+# Personal data (input + state) — never commit
+data/fidelity/*.csv
+data/fidelity/*.xlsx
+data/fidelity/*.xls
+data/theses/*.md
+data/watchlist.md
+data/portfolio-state.json
+!data/fidelity/.gitkeep
+!data/theses/.gitkeep
+!data/theses/_TEMPLATE.md
+
+# External data cache
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+.env
+.env.*
+!.env.example
