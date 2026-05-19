@@ -9,6 +9,15 @@ chains:
   - competitive-analysis
   - comps-analysis
   - idea-generation
+triggers:
+  - sector primer
+  - thematic primer
+  - sector deep dive
+  - theme deep dive
+  - market research
+  - 行业研究
+  - 主题研究
+  - 板块深度
 ---
 
 # Agent: Market Researcher

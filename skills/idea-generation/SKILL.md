@@ -147,3 +147,11 @@ shortlist with full paragraphs. Use judgment.
 - **Don't fabricate the universe.** If user didn't give a list and you
   don't have a screener, ask for tickers or a sector benchmark to
   start from.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist short "<user query>"` and address
+its findings. This skill defaults to **short-form** output — surface uncited
+claims as `[UNSOURCED]` rather than guessing. Upgrade to `long` (and run
+`preflight review long` + rubber-duck) if the deliverable grows past ~800
+words or includes a thesis / valuation / directional judgment.

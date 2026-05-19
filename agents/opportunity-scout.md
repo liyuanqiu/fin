@@ -8,6 +8,14 @@ chains:
   - idea-generation
   - comps-analysis
   - competitive-analysis (light)
+triggers:
+  - opportunity scout
+  - find me ideas
+  - surface ideas
+  - shortlist
+  - new ideas
+  - 找机会
+  - 挖标的
 ---
 
 # Agent: Opportunity Scout

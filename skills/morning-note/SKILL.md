@@ -91,3 +91,11 @@ asked.
 
 Skip for daily morning notes (too short, too routine). Use judgment if
 you wrote a particularly long one.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist short "<user query>"` and address
+its findings. This skill defaults to **short-form** output — surface uncited
+claims as `[UNSOURCED]` rather than guessing. Upgrade to `long` (and run
+`preflight review long` + rubber-duck) if the deliverable grows past ~800
+words or includes a thesis / valuation / directional judgment.

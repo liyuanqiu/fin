@@ -125,3 +125,11 @@ Apply caps in order:
   user request — and even then, surface risk asymmetry first.
 - **"Full Kelly" is a math result, not a recommendation.** Don't
   surface it as a size.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist short "<user query>"` and address
+its findings. This skill defaults to **short-form** output — surface uncited
+claims as `[UNSOURCED]` rather than guessing. Upgrade to `long` (and run
+`preflight review long` + rubber-duck) if the deliverable grows past ~800
+words or includes a thesis / valuation / directional judgment.

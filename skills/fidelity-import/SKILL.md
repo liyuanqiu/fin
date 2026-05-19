@@ -112,3 +112,11 @@ It's a snapshot of the last successful import, with the snapshot
 warning baked in. Other skills (`portfolio-rebalance`, `tax-loss-
 harvesting`, `thesis-tracker bulk review`) read this file rather
 than re-parsing the CSV every time.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist short "<user query>"` and address
+its findings. This skill defaults to **short-form** output — surface uncited
+claims as `[UNSOURCED]` rather than guessing. Upgrade to `long` (and run
+`preflight review long` + rubber-duck) if the deliverable grows past ~800
+words or includes a thesis / valuation / directional judgment.

@@ -104,3 +104,15 @@ python3 scripts/yfin.py multiples <T>
 
 Yes — sector primers tend to repeat numbers in multiple places (TAM in
 intro, in players table, in multiples). Reconcile via rubber-duck.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist long "<user query>"`. This skill
+defaults to **long-form** output, so before sending you must also:
+
+1. Pipe the draft to `python3 scripts/preflight.py review long` and address
+   every finding (or document an intentional skip in the ledger).
+2. Run the `rubber-duck` task agent over the draft; record the result in the
+   ledger with evidence (`ok — no blocking findings` / `ok — applied: ...`).
+3. Paste the harness ledger from `preflight checklist` verbatim at the end
+   of the deliverable.

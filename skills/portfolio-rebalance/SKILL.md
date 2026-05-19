@@ -121,3 +121,11 @@ execute.
 Yes — rebalance math + tax impact + wash-sale rule combine in ways
 that are easy to get wrong. Reviewer should sanity-check trade
 direction, tax estimates, and wash-sale flags.
+
+## Before sending
+
+Run `python3 scripts/preflight.py checklist short "<user query>"` and address
+its findings. This skill defaults to **short-form** output — surface uncited
+claims as `[UNSOURCED]` rather than guessing. Upgrade to `long` (and run
+`preflight review long` + rubber-duck) if the deliverable grows past ~800
+words or includes a thesis / valuation / directional judgment.

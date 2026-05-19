@@ -44,7 +44,12 @@ the full operating rules.
 
 ## Usage
 
-Just talk to it. Skill loading is automatic per the instructions file.
+Talk to it. The harness enforces its workflow via `scripts/preflight.py`
+(see [`scripts/TOOLS.md`](scripts/TOOLS.md)) — the LLM is instructed to
+call `preflight route` as the first action of every turn and
+`preflight checklist` before sending any deliverable. Long-form
+deliverables also get a mechanical `preflight review` pass plus a
+rubber-duck critique, and end with a harness ledger.
 
 ```
 "Analyze NVDA's latest quarter."

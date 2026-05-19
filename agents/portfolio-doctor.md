@@ -10,6 +10,14 @@ chains:
   - thesis-tracker (bulk)
   - portfolio-rebalance
   - tax-loss-harvesting
+triggers:
+  - portfolio health check
+  - portfolio review
+  - doctor visit
+  - full portfolio
+  - 组合体检
+  - 组合复盘
+  - 组合全面检查
 ---
 
 # Agent: Portfolio Doctor

@@ -8,6 +8,33 @@ Each entry: name, purpose, invocation example, output description.
 
 ---
 
+## `scripts/preflight.py` — harness routing + pre-send checklist
+
+**Not a data tool. The harness control layer.** Required on every turn.
+
+```bash
+# First call of every turn:
+python3 scripts/preflight.py route "<user query verbatim>"
+
+# Before sending any deliverable:
+python3 scripts/preflight.py checklist <short|long> "<user query>"
+
+# Long-form deliverables only — mechanical draft inspection (stdin):
+python3 scripts/preflight.py review long < draft.md
+
+# Debug — dump all loaded skills/agents and their triggers:
+python3 scripts/preflight.py list
+```
+
+**Output:** Human-readable text to stdout. `route` writes a run record
+to `.cache/preflight/last_route.json` which `checklist` reads to verify
+the route step. `review` exits non-zero when findings are present.
+
+See `.github/copilot-instructions.md` (Preflight + Pre-send checks
+sections) for the binding rules.
+
+---
+
 ## `scripts/cache.py` — shared filesystem cache
 
 Backing store for every API client. Don't call directly from analysis;

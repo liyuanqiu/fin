@@ -7,6 +7,13 @@ description: |
 chains:
   - earnings-analysis
   - thesis-tracker
+triggers:
+  - full earnings update
+  - post-earnings workflow
+  - earnings reviewer
+  - full quarter review
+  - 财报全流程
+  - 全套财报分析
 ---
 
 # Agent: Earnings Reviewer
